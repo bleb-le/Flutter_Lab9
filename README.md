@@ -1,17 +1,25 @@
-# slot_machine_belyaeva
+# Слот-машина на Flutter (Лабораторная работа №9)
 
-A new Flutter project.
+приложение слот-машина!!
 
-## Getting Started
+## Я
+*ФИ:* БЕЛЯЕВА ВИКТОРИЯ
+*Группа:* ИСП-241
 
-This project is a starting point for a Flutter application.
+## Что изучили
+- узнали, чем `StatefulWidget` отличается от `StatelessWidget` и когда виджету нужно хранить изменяемое состояние
++ научились обновлять интерфейс с помощью `setState()`
+- реализовали обработку нажатий кнопок и случайное изменение символов слот-машины
 
-A few resources to get you started if this is your first Flutter project:
+## Скриншот финального приложения
+![казиислот-машина](img/step3_belyaeva.png) 
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Инструкция по запуску
+```bash
+  1. git clone https://github.com/bleb-le/Flutter_Lab9
+  2. cd slot_machine_belyaeva
+  3. flutter pub get
+  4. flutter run -d chrome
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
